@@ -121,7 +121,7 @@ useHead({
           <CreditName>
             <template #name>
               <NuxtLink
-to="https://palia.wiki.gg" class="flex items-center gap-1 underline underline-offset-4"
+to="https://paliawiki.org" class="flex items-center gap-1 underline underline-offset-4"
                 rel="noopener" target="_blank" :prefetch="false">
                 Palia Wiki
               </NuxtLink>
